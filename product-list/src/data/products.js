@@ -1,0 +1,50 @@
+export const productsData = [
+  {
+    id: 1,
+    name: 'Wireless Headphones',
+    price: 99,
+    category: 'Electronics',
+    rating: 4.5,
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300',
+  },
+  {
+    id: 2,
+    name: 'Running Shoes',
+    price: 120,
+    category: 'Clothing',
+    rating: 4.2,
+    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300',
+  },
+  {
+    id: 3,
+    name: 'Smart Watch',
+    price: 199,
+    category: 'Electronics',
+    rating: 4.8,
+    image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300',
+  },
+  {
+    id: 4,
+    name: 'Leather Wallet',
+    price: 45,
+    category: 'Accessories',
+    rating: 4.0,
+    image: 'https://images.unsplash.com/photo-1627123424574-724758594e93?w=300',
+  },
+  {
+    id: 5,
+    name: 'Canvas Backpack',
+    price: 65,
+    category: 'Accessories',
+    rating: 4.4,
+    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300',
+  },
+  {
+    id: 6,
+    name: 'Casual T-Shirt',
+    price: 25,
+    category: 'Clothing',
+    rating: 3.9,
+    image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=300',
+  }
+];
